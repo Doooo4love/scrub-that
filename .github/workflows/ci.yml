@@ -1,0 +1,14 @@
+name: CI
+"on": [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - name: Dogfood - check our own source is clean
+        # tests/ and examples/ contain fake secrets on purpose, so scan code only
+        run: python -m scrub_that --check scrub_that/cli.py scrub_that/__init__.py scrub_that/__main__.py
