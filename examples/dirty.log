@@ -1,0 +1,22 @@
+2026-01-15T09:12:03Z INFO  starting worker, env=production, region=us-east-1
+2026-01-15T09:12:03Z INFO  connecting to postgres://appuser:fake-db-password@db.example.com:5432/appdb
+2026-01-15T09:12:04Z DEBUG aws credentials loaded: AKIAIOSFODNN7EXAMPLE
+2026-01-15T09:12:04Z DEBUG github token ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE accepted
+2026-01-15T09:12:05Z INFO  slack webhook configured with xoxb-FAKEFAKEFAKEFAKEFAKE
+2026-01-15T09:12:05Z DEBUG openai key sk-proj-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE loaded
+2026-01-15T09:12:05Z DEBUG anthropic key sk-ant-api03-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE loaded
+2026-01-15T09:12:06Z DEBUG google key AIzaSyFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEF loaded
+2026-01-15T09:12:06Z INFO  request from 203.0.113.42, session 123e4567-e89b-12d3-a456-426614174000
+2026-01-15T09:12:07Z DEBUG Authorization: Bearer fake-bearer-token-1234567890
+2026-01-15T09:12:07Z DEBUG Authorization: Basic ZmFrZTpmYWtlLXBhc3N3b3Jk
+2026-01-15T09:12:08Z DEBUG session jwt eyJhbGciOiJub25lIn0.eyJmYWtlIjp0cnVlfQ.FAKEsignatureFAKEsignature
+2026-01-15T09:12:09Z WARN  login failed for jane.doe@example.com, password=hunter2-is-not-real
+2026-01-15T09:12:10Z INFO  config echo: token=${API_TOKEN} password=changeme (placeholders, not secrets)
+2026-01-15T09:12:11Z INFO  payment ok, card 4242 4242 4242 4242, order 1234 5678 9012 3456
+2026-01-15T09:12:12Z INFO  callback number on file: +1 415-555-0132
+2026-01-15T09:12:13Z DEBUG loaded signing key:
+-----BEGIN EXAMPLE PRIVATE KEY-----
+FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE
+FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE
+-----END EXAMPLE PRIVATE KEY-----
+2026-01-15T09:12:14Z INFO  worker ready
